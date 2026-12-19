@@ -19,6 +19,6 @@
   "homepage": "https://github.com/sota0121/resume#readme",
   "dependencies": {
     "md-to-pdf": "^5.2.5",
-    "puppeteer": "^24.7.2"
+    "puppeteer": "^26.3.0"
   }
 }
